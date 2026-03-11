@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>7 Steps to Success Agent Launchpad</title>
+    <meta
+      name="description"
+      content="A premium onboarding launchpad that guides new agents through the first seven actions required for a fast, compliant start."
+    />
+    <meta
+      property="og:title"
+      content="7 Steps to Success Agent Launchpad"
+    />
+    <meta
+      property="og:description"
+      content="Start strong with a clean, step-by-step onboarding launchpad for new agents."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#2C5EBA" />
+    <link rel="canonical" href="https://example.com/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="site-shell">
+      <header class="site-header" id="top">
+        <div class="container header-inner">
+          <a class="brand" href="#top" aria-label="Go to top">
+            <img
+              src="assets/logo-dac.svg"
+              alt="David Allen Capital, Inc. Independent Broker"
+              class="brand-logo"
+              width="420"
+              height="110"
+            />
+          </a>
+
+          <nav class="top-nav" aria-label="Primary">
+            <a href="#hero">Overview</a>
+            <a href="#steps">7 Steps</a>
+            <a href="#huddles">Daily Zoom</a>
+            <a href="#links">Link Hub</a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="main">
+        <section class="hero-section" id="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Fast Start Onboarding</p>
+              <h1 id="hero-title">7 Steps to Success</h1>
+              <p class="hero-subtitle" id="hero-subtitle"></p>
+              <p class="hero-description" id="hero-description"></p>
+
+              <div class="hero-actions">
+                <a
+                  id="hero-primary-cta"
+                  class="btn btn-primary btn-xl"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Get Certified
+                </a>
+                <a class="btn btn-secondary btn-xl" href="#steps">
+                  Review the 7 Steps
+                </a>
+              </div>
+
+              <div class="trust-strip" id="trust-strip" aria-label="Trust highlights"></div>
+            </div>
+
+            <aside class="hero-panel reveal">
+              <div class="hero-panel-card glass-card">
+                <p class="panel-label">Launch Sequence</p>
+                <ol class="launch-sequence" id="launch-sequence"></ol>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section-intro section-blue">
+          <div class="container intro-inner reveal">
+            <p class="section-kicker">Welcome</p>
+            <h2>Let’s get you off to a fast start</h2>
+            <p>
+              You’ve joined a mission-driven company helping small business owners
+              access capital and services they need to grow. The steps below are
+              organized in the correct order so you can launch quickly, stay aligned,
+              and build momentum from day one.
+            </p>
+          </div>
+        </section>
+
+        <section class="steps-section" id="steps">
+          <div class="container steps-layout">
+            <aside class="steps-sidebar">
+              <div class="steps-sidebar-card">
+                <p class="sidebar-title">In Order</p>
+                <nav id="step-nav" class="step-nav" aria-label="Step navigation"></nav>
+              </div>
+            </aside>
+
+            <div id="steps-root" class="steps-root"></div>
+          </div>
+        </section>
+
+        <section class="schedule-section section-blue" id="huddles">
+          <div class="container reveal">
+            <div class="section-head">
+              <p class="section-kicker">Daily Rhythm</p>
+              <h2>Daily Live Zoom Huddles</h2>
+              <p>
+                Stay plugged in, sharpen your message, and hear what the field is
+                talking about right now.
+              </p>
+            </div>
+
+            <div class="schedule-card">
+              <div class="schedule-block">
+                <span class="schedule-badge">Monday–Friday</span>
+                <h3>Daily Live Zoom Huddles | M-F @ 11:30 EST</h3>
+                <p>
+                  Make this part of your weekly operating cadence. Consistency here
+                  compounds into clarity, confidence, and better execution.
+                </p>
+              </div>
+
+              <div class="schedule-actions">
+                <a
+                  class="btn btn-primary btn-lg"
+                  href="https://daczoom.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Join at DACZoom.com
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="links-section" id="links">
+          <div class="container reveal">
+            <div class="section-head">
+              <p class="section-kicker">Replicated Links</p>
+              <h2>Your personal Link Hub</h2>
+              <p>
+                Enter your Broker ID# once, generate your replicated links, and copy
+                them instantly for outreach, follow-up, and sharing.
+              </p>
+            </div>
+
+            <div class="link-hub-card">
+              <form class="broker-form" id="broker-form">
+                <label for="broker-id" class="input-label">Broker ID#</label>
+                <div class="broker-form-row">
+                  <input
+                    id="broker-id"
+                    name="broker-id"
+                    class="text-input"
+                    type="text"
+                    placeholder="Enter your Broker ID#"
+                    autocomplete="off"
+                    required
+                  />
+                  <button class="btn btn-primary" type="submit">Generate</button>
+                </div>
+                <p class="input-help">
+                  This tool appends your Broker ID# to the end of each core link.
+                </p>
+              </form>
+
+              <div id="generated-links" class="generated-links" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div>
+            <p class="footer-title">7 Steps to Success Agent Launchpad</p>
+            <p class="footer-copy">
+              Built for fast, orderly onboarding with clear next actions and clean
+              link management.
+            </p>
+          </div>
+
+          <p class="footer-disclaimer">
+            All examples and scenarios shown are for illustration and mathematical
+            demonstration purposes only. Earnings depend on personal effort, skill,
+            and market conditions. No income is earned without acquiring customers.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

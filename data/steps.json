@@ -1,0 +1,157 @@
+[
+  {
+    "number": 1,
+    "navLabel": "Get Certified",
+    "kicker": "Step 1",
+    "title": "Get Certified",
+    "themeClass": "step-highlight",
+    "paragraphs": [
+      "Before you begin serving clients, complete your DAC Broker Certification. This ensures you understand the products, compliance policies, and client service standards expected of you.",
+      "Certification unlocks full commission eligibility and prepares you to represent DAC the right way from the start."
+    ],
+    "note": {
+      "title": "LMS Access Requirement",
+      "body": "To access your LMS portal for the first time, use your Broker ID# as your username and create a password. The LMS is separate from your DAC Back Office login."
+    },
+    "points": [
+      {
+        "title": "Username",
+        "body": "Your username is your Broker ID#."
+      },
+      {
+        "title": "Password Setup",
+        "body": "You must create a password before first use."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Get Certified",
+        "url": "https://www.dactraining.com/start/",
+        "variant": "primary",
+        "large": true,
+        "external": true
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "navLabel": "Complete Business Funding Training",
+    "kicker": "Step 2",
+    "title": "Complete Business Funding Training",
+    "themeClass": "step-blue",
+    "paragraphs": [
+      "Next, dive into Business Funding Training. You’ll learn who the ideal clients are, how the funding process works, and how to better match business owners with the right opportunities.",
+      "This training gives you the knowledge and confidence to start having conversations that lead to approvals."
+    ],
+    "points": [
+      {
+        "title": "Ideal Clients",
+        "body": "Learn who the strongest prospects are before you start outreach."
+      },
+      {
+        "title": "Funding Process",
+        "body": "Understand how the process works from conversation to approval."
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "navLabel": "Review Comp Plan Documents",
+    "kicker": "Step 3",
+    "title": "Review Comp Plan Documents",
+    "paragraphs": [
+      "Review the compensation plan documents so you understand how your income works from the beginning.",
+      "Personal commissions start at 40%, and your performance impacts how your pay scales over time."
+    ],
+    "points": [
+      {
+        "title": "Starting Point",
+        "body": "Personal commissions begin at 40%."
+      },
+      {
+        "title": "Performance Impact",
+        "body": "Your production affects how your payout grows."
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "navLabel": "Complete Your Private Game Plan",
+    "kicker": "Step 4",
+    "title": "Complete Your Private Game Plan",
+    "themeClass": "step-blue",
+    "paragraphs": [
+      "Don’t launch in a vacuum. Work through your first-action plan with your enroller or leadership team so your first outreach, follow-up, and focus are aligned.",
+      "A short one-on-one planning session helps convert information into action and keeps your first week intentional."
+    ],
+    "actions": [
+      {
+        "label": "Schedule a one-on-one session with your enroller or leadership team",
+        "url": "#",
+        "variant": "secondary",
+        "large": true,
+        "external": false
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "navLabel": "Climb Up the Personal Commission Ladder",
+    "kicker": "Step 5",
+    "title": "Climb Up the Personal Commission Ladder",
+    "paragraphs": [
+      "As you fund more clients, your personal commission level can grow to 80%.",
+      "Each level you reach stays with you, which makes early production and consistency especially valuable."
+    ],
+    "points": [
+      {
+        "title": "Growth Potential",
+        "body": "Personal commissions can rise to 80%."
+      },
+      {
+        "title": "Locked-In Progress",
+        "body": "Each level achieved stays with you."
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "navLabel": "Build Your Agency Team (Optional)",
+    "kicker": "Step 6",
+    "title": "Build Your Agency Team (Optional)",
+    "paragraphs": [
+      "Team building is completely optional. You do not need to build a team to begin earning.",
+      "If you choose to do it, it can become a powerful way to earn leveraged override income by helping other agents succeed."
+    ],
+    "points": [
+      {
+        "title": "Completely Optional",
+        "body": "This is not required for your launch or for personal production."
+      },
+      {
+        "title": "Leveraged Income",
+        "body": "It creates a path to override income through agent support and duplication."
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "navLabel": "Attend Daily Zoom Discussions",
+    "kicker": "Step 7",
+    "title": "Attend Daily Zoom Discussions",
+    "themeClass": "step-blue",
+    "paragraphs": [
+      "Stay close to the field by attending the daily Zoom discussions. This is where you hear current conversations, sharpen your message, and stay aligned with what matters now.",
+      "Make it part of your routine so you stay informed, encouraged, and in motion."
+    ],
+    "actions": [
+      {
+        "label": "Go to DACZoom.com",
+        "url": "https://daczoom.com",
+        "variant": "primary",
+        "large": true,
+        "external": true
+      }
+    ]
+  }
+]

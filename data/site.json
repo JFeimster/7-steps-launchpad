@@ -1,0 +1,35 @@
+{
+  "brand": {
+    "name": "7 Steps to Success Agent Launchpad",
+    "wordmark": "David Allen Capital, Inc. Independent Broker"
+  },
+  "hero": {
+    "subtitle": "Welcome to DAC — let’s get you off to a fast start",
+    "description": "This launchpad turns the first days of onboarding into a clear, premium, step-by-step path. Start in order, complete the essentials, and build early momentum with the right actions first.",
+    "primaryCta": {
+      "label": "Get Certified",
+      "url": "https://www.dactraining.com/start/"
+    },
+    "trust": [
+      "Ordered 7-step launch path",
+      "Commission-critical first actions",
+      "Replicated links in one place"
+    ]
+  },
+  "linkHub": {
+    "templates": [
+      {
+        "label": "Business Funding Link",
+        "base": "https://www.bankbreezy.com"
+      },
+      {
+        "label": "Business Capital Link",
+        "base": "https://www.davidallencapital.com/business-capital"
+      },
+      {
+        "label": "Partner Opportunity Link",
+        "base": "https://www.davidallencapital.com/partner"
+      }
+    ]
+  }
+}

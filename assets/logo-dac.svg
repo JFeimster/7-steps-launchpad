@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-labelledby="title desc">
+  <title id="title">David Allen Capital, Inc. Independent Broker</title>
+  <desc id="desc">DAC logo recreation with company subtitle.</desc>
+  <rect x="0" y="0" width="180" height="120" fill="#231f20"/>
+  <rect x="181" y="0" width="180" height="120" fill="#231f20"/>
+  <rect x="362" y="0" width="180" height="120" fill="#231f20"/>
+  <line x1="180.5" y1="0" x2="180.5" y2="120" stroke="#ffffff" stroke-opacity="0.75"/>
+  <line x1="361.5" y1="0" x2="361.5" y2="120" stroke="#ffffff" stroke-opacity="0.75"/>
+  <text x="26" y="104" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="98" fill="#ffffff">D</text>
+  <text x="198" y="104" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="98" fill="#ffffff">A</text>
+  <text x="381" y="104" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="98" fill="#ffffff">C</text>
+  <text x="0" y="160" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="44" fill="#231f20">David Allen Capital, Inc.</text>
+  <text x="34" y="205" font-family="Arial, sans-serif" font-style="italic" font-size="39" fill="#231f20">Independent Broker</text>
+</svg>
